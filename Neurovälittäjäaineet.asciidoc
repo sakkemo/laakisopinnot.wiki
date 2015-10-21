@@ -1,6 +1,6 @@
 == Kriteerit
 EDIT
-* Synteesi neuronissa (de novo)
+* Synteesi neuronissa (de novo, eli della nueve)
 * Varastointi hermon päässä ennen vapautusta, esimerkiksi vesikkeleissä
 * Vapautus stimuluksen (e.g. aktiopotentiaali) myötä
 * Sitoutuu ja tunnistetaan postsynaptisessa hermosolussa
