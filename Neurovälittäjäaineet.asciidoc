@@ -1,4 +1,5 @@
 == Kriteerit
+EDIT
 * Synteesi neuronissa (de novo)
 * Varastointi hermon päässä ennen vapautusta, esimerkiksi vesikkeleissä
 * Vapautus stimuluksen (e.g. aktiopotentiaali) myötä
