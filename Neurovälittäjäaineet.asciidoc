@@ -1,5 +1,3 @@
-= Neurovälittäjäaineet
-
 == Kriteerit
 * Synteesi neuronissa (de novo)
 * Varastointi hermon päässä ennen vapautusta, esimerkiksi vesikkeleissä
